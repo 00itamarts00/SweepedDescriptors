@@ -8,5 +8,5 @@ pytest==7.2.0
 python_package==1.0-dev
 rich==13.3.2
 spacy==3.5.1
-torch==2.0.0
+torch==2.8.0
 tqdm==4.65.0
